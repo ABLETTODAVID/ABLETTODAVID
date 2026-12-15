@@ -70,9 +70,6 @@ Application mobile permettant aux citoyens de signaler les problèmes rencontré
 ### ALERION
 Projet numérique consacré à la prévention et à la gestion des inondations.
 
-### SanaAfrika
-Initiative numérique visant à faciliter l'accès aux soins de santé et aux spécialistes.
-
 ### Gestion de stock
 Application desktop développée en C# pour la gestion des stocks.
 
